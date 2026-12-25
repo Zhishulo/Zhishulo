@@ -354,4 +354,5 @@
 
   <p><sub>如果我的项目对你有帮助，欢迎点一个 ⭐ —— 你的鼓励是我更新的动力 💙</sub></p>
   <p><sub>Made with ❤️ and a lot of ☕ · 愿我们都能被这个世界温柔以待 🌤️</sub></p>
+  <p><sub>本仓库内容采用 <a href="LICENSE">MIT + NO CLAUDE License（MITNC-1.0）</a>。</sub></p>
 </div>
