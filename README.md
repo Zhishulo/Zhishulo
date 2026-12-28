@@ -30,13 +30,11 @@
   <h2>👋 你好，我是 <b>Zhishulo</b></h2>
 
   <p>
-    🎓 <b>中国石油大学（北京）</b> · 本科在读<br>
     🔬 研究主线：<b>事件驱动概率时序预测</b>（Event-Aware Probabilistic Time Series Forecasting）
     &nbsp;·&nbsp; <b>可解释性人工智能</b>（XAI）&nbsp;·&nbsp; <b>科研自动化智能体</b>（MCP Agent）
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/中国石油大学（北京）-1F3A93?style=for-the-badge" alt="中国石油大学（北京）">
     <img src="https://img.shields.io/badge/Event--Aware%20Forecasting-4facfe?style=for-the-badge" alt="Event-Aware Forecasting">
     <img src="https://img.shields.io/badge/Explainable%20AI-6BCBFF?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Explainable AI">
     <img src="https://img.shields.io/badge/MCP%20Agent-7b2ff7?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP Agent">
